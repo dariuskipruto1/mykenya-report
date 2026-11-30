@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch My Kenya Report",
+      "request": "launch",
+      "type": "chrome",
+      "url": "http://localhost:4173/index.html",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

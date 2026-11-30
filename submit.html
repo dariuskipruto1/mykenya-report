@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Submit a public-interest report in Kenya. Anonymous submissions are supported.">
+  <title>Submit a Report | My Kenya Report</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/app.css" rel="stylesheet">
+</head>
+<body>
+  <div id="siteHeader"></div>
+  <main id="main">
+    <header class="page-hero"><div class="container"><p class="eyebrow">Your voice matters</p><h1>Submit a public-interest report</h1><p class="lead mb-0">You may submit anonymously. Share only information relevant to the public concern and avoid exposing anyone to harm.</p></div></header>
+    <section class="container section-space">
+      <div class="row justify-content-center"><div class="col-lg-9">
+        <div class="privacy-note mb-4"><strong>Before you begin:</strong> This form is not for emergencies. Submissions are private by default and are not automatically verified or published. Keep your reference code to track progress. <a href="guidelines.html">Read the reporting guidelines</a>.</div>
+        <div id="submitStatus" class="alert" role="status" aria-live="polite" hidden></div>
+        <form id="reportForm" method="post" action="submit.html" class="content-panel p-3 p-md-5">
+          <div class="d-none" aria-hidden="true"><label for="website">Leave this field blank</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="mb-3"><label class="form-label" for="title">Report title</label><input class="form-control" id="title" name="title" required minlength="5" maxlength="150" autocomplete="off"><div class="form-text">Use a concise, factual description. Avoid names unless essential.</div></div>
+          <div class="mb-3"><label class="form-label" for="description">What happened?</label><textarea class="form-control" id="description" name="description" rows="6" required minlength="20" maxlength="5000"></textarea><div class="form-text">Include relevant details, dates, and what you directly observed. Do not present an unverified claim as proven.</div></div>
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label" for="county">County</label><select class="form-select" id="county" name="county" required></select></div>
+            <div class="col-md-6"><label class="form-label" for="subCounty">Sub-county or location</label><input class="form-control" id="subCounty" name="sub_county" maxlength="120" autocomplete="off"></div>
+            <div class="col-md-6"><label class="form-label" for="category">Category</label><select class="form-select" id="category" name="category" required></select></div>
+            <div class="col-md-6"><label class="form-label" for="incidentDate">Date of incident (if known)</label><input class="form-control" id="incidentDate" name="incident_date" type="date"></div>
+          </div>
+          <div class="mt-4 mb-3"><label class="form-label" for="evidence">Supporting files (optional)</label><input class="form-control" id="evidence" name="evidence" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple><div class="form-text">Up to 3 files; JPG, PNG, WebP, or PDF; maximum 8 MB each. Evidence is stored privately and is not shown in public reports.</div></div>
+          <div class="mb-3"><label class="form-label" for="evidenceDescription">Evidence description (optional)</label><textarea class="form-control" id="evidenceDescription" rows="2" maxlength="500" placeholder="Explain what the attached files show"></textarea></div>
+          <div class="form-check mb-3"><input class="form-check-input" id="shareContact" type="checkbox"><label class="form-check-label" for="shareContact">I want to optionally share contact details so moderators can ask for clarification.</label></div>
+          <div id="contactFields" class="row g-3 mb-4" hidden>
+            <div class="col-md-6"><label class="form-label" for="contactName">Name (optional)</label><input class="form-control" id="contactName" maxlength="100" autocomplete="name"></div>
+            <div class="col-md-6"><label class="form-label" for="contactEmail">Email (optional)</label><input class="form-control" id="contactEmail" type="email" maxlength="255" autocomplete="email"></div>
+          </div>
+          <div class="privacy-note mb-4"><strong>Privacy:</strong> Contact details are kept separate from public report content and are intended only for authorized moderation. Do not attach documents that reveal sensitive personal data unless necessary. See the <a href="privacy.html">privacy notice</a>.</div>
+          <button type="submit" class="btn btn-primary btn-lg">Submit report</button>
+        </form>
+      </div></div>
+    </section>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
