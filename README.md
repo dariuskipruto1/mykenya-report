@@ -26,6 +26,7 @@ For a local preview from the project root, run `python -m http.server 4173` and 
 - `reports.html`: search/filter published reports. Only reports explicitly marked public are returned.
 - `report.html`: public detail view for an individual published report.
 - `counties.html`: all 47 Kenyan counties with live published-report totals.
+- The county and sub-county submission options use county-government sub-counties aligned with constituencies. The [IEBC lists 290 constituency offices](https://www.iebc.or.ke/docs/Physical_Locations_of_Constituency_Offices_in_Kenya_290_Constituencies.pdf); choose “Other / not listed” when a location is not represented.
 - `admin.html`: trusted moderator sign-in, report review, private notes, category management, notifications, CSV export, and print/PDF export.
 - Duplicate warnings run against reports from the previous 30 days.
 - The submission form includes a honeypot and evidence descriptions.

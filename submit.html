@@ -24,7 +24,7 @@
           <div class="mb-3"><label class="form-label" for="description">What happened?</label><textarea class="form-control" id="description" name="description" rows="6" required minlength="20" maxlength="5000"></textarea><div class="form-text">Include relevant details, dates, and what you directly observed. Do not present an unverified claim as proven.</div></div>
           <div class="row g-3">
             <div class="col-md-6"><label class="form-label" for="county">County</label><select class="form-select" id="county" name="county" required></select></div>
-            <div class="col-md-6"><label class="form-label" for="subCounty">Sub-county or location</label><input class="form-control" id="subCounty" name="sub_county" maxlength="120" autocomplete="off"></div>
+            <div class="col-md-6"><label class="form-label" for="subCounty">Sub-county or location</label><select class="form-select" id="subCounty" name="sub_county" disabled><option value="">Choose a county first</option></select><div class="form-text">Options follow county-government sub-counties aligned with constituencies. Choose “Other / not listed” if needed.</div></div>
             <div class="col-md-6"><label class="form-label" for="category">Category</label><select class="form-select" id="category" name="category" required></select></div>
             <div class="col-md-6"><label class="form-label" for="incidentDate">Date of incident (if known)</label><input class="form-control" id="incidentDate" name="incident_date" type="date"></div>
           </div>
